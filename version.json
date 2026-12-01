@@ -1,9 +1,9 @@
 {
-    "versionCode":  27,
-    "versionName":  "1.0.26",
-    "apkUrl":  "https://github.com/nexusistemas/financas-nexus-updates/releases/download/v1.0.26/Financas-Nexus-v1.0.26.apk",
-    "sha256":  "c02240a184632ffefa7ba50da6b9e3eee8699841b6e4f9efa2020401b695074f",
-    "apkSizeBytes":  18585502,
-    "changelog":  "Atualizacao Financas Nexus v1.0.26 com melhorias de desempenho, estabilidade e seguranca.",
-    "publishedAt":  "2026-11-30T23:14:01Z"
+    "versionCode":  28,
+    "versionName":  "1.0.27",
+    "apkUrl":  "https://github.com/nexusistemas/financas-nexus-updates/releases/download/v1.0.27/Financas-Nexus-v1.0.27.apk",
+    "sha256":  "a6311ad2a4f02024b2da79ac1027758b0fe88573ae4f352eb4404132d680989d",
+    "apkSizeBytes":  18601882,
+    "changelog":  "Atualizacao Financas Nexus v1.0.27 com melhorias de desempenho, estabilidade e seguranca.",
+    "publishedAt":  "2026-12-01T00:06:57Z"
 }
